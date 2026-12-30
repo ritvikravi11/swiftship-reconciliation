@@ -1,14 +1,38 @@
 """Read-only SwiftShip operations dashboard."""
 
 import os
+from html import escape
 
+import altair as alt
 import psycopg
 import streamlit as st
 from psycopg.rows import dict_row
 from streamlit.errors import StreamlitSecretNotFoundError
 
 st.set_page_config(page_title="SwiftShip Operations", layout="wide")
-st.title("SwiftShip Operations")
+
+HERO_STYLES = """
+<style>
+.swiftship-header {
+    background: linear-gradient(112deg, #122442, #1e4171);
+    border-radius: 16px;
+    color: #fff;
+    padding: clamp(22px, 4vw, 36px);
+    margin-bottom: 14px;
+}
+.swiftship-header h1 {
+    color: #fff;
+    font-size: clamp(1.9rem, 4vw, 2.7rem);
+    line-height: 1.12;
+    margin: 0 0 10px;
+    padding: 0;
+}
+.swiftship-header p {
+    color: #dce8fa;
+    margin: 0;
+}
+</style>
+"""
 
 FIXES_SQL = """
     SELECT CASE reason
@@ -33,32 +57,46 @@ def read_dashboard(connection):
                (SELECT count(*) FROM exceptions WHERE exception_type = 'Billing overcharge') AS overcharges,
                (SELECT count(*) FROM quarantine) AS quarantined
     """, (settings["as_of"],)).fetchone()
-    st.caption(f"December 2026 simulation · Report as of {settings['as_of']:%d %b %Y, %H:%M %Z}")
-    columns = st.columns(4)
-    columns[0].metric("Total at risk", f"${summary['total']:,.2f}")
+    report_time = escape(f"{settings['as_of']:%d %b %Y, %H:%M %Z}")
+    st.html(f"""
+        {HERO_STYLES}
+        <header class="swiftship-header">
+            <h1>SwiftShip Operations</h1>
+            <p>December 2026 simulation · Report as of {report_time}</p>
+        </header>
+    """)
     breach_rate = summary["breaches"] / summary["eligible"] if summary["eligible"] else 0
-    columns[1].metric("SLA breach rate", f"{breach_rate:.1%}")
-    columns[2].metric("Overcharges found", summary["overcharges"])
-    columns[3].metric("Quarantined records", summary["quarantined"])
-    st.caption("KPIs and fix ranking cover the full sample. Use the filters to narrow the exception list.")
+    metrics = (
+        ("Total at risk", f"${summary['total']:,.2f}"),
+        ("SLA breach rate", f"{breach_rate:.1%}"),
+        ("Overcharges found", summary["overcharges"]),
+        ("Quarantined records", summary["quarantined"]),
+    )
+    for column, (label, value) in zip(st.columns(4), metrics):
+        column.container(border=True).metric(label, value)
 
-    with st.expander("Dollar impact and fix ranking", expanded=True):
+    by_type = connection.execute("""
+        SELECT exception_type AS "Type", count(*) AS "Cases", sum(impact_usd) AS "USD at risk"
+        FROM exceptions GROUP BY exception_type ORDER BY 3 DESC NULLS LAST, 1
+    """).fetchall()
+    by_carrier = connection.execute("""
+        SELECT coalesce(carrier, 'Unknown') AS "Carrier", count(*) AS "Cases", sum(impact_usd) AS "USD at risk"
+        FROM exceptions GROUP BY 1 ORDER BY 3 DESC NULLS LAST, 1
+    """).fetchall()
+    show_overview_charts(by_carrier, by_type)
+
+    with st.expander("Detailed breakdown and top fixes"):
         left, middle, right = st.columns(3)
         left.markdown("**By exception type**")
-        left.dataframe(connection.execute("""
-            SELECT exception_type AS "Type", count(*) AS "Cases", sum(impact_usd) AS "USD at risk"
-            FROM exceptions GROUP BY exception_type ORDER BY 3 DESC NULLS LAST, 1
-        """).fetchall(), hide_index=True)
+        left.dataframe(by_type, hide_index=True)
         middle.markdown("**By carrier**")
-        middle.dataframe(connection.execute("""
-            SELECT coalesce(carrier, 'Unknown') AS "Carrier", count(*) AS "Cases", sum(impact_usd) AS "USD at risk"
-            FROM exceptions GROUP BY 1 ORDER BY 3 DESC NULLS LAST, 1
-        """).fetchall(), hide_index=True)
+        middle.dataframe(by_carrier, hide_index=True)
         right.markdown("**Top three fixes**")
         right.dataframe(connection.execute(FIXES_SQL).fetchall(), hide_index=True)
         st.caption("A blank dollar impact means the sample has no supported amount for that exception.")
 
     st.subheader("Shipment exceptions")
+    st.caption("Filters apply to this list. The overview covers the full sample.")
     rows = connection.execute("""
         SELECT exception_id, order_id, exception_type, coalesce(carrier, 'Unknown') AS carrier,
                coalesce(tier, 'Unknown') AS tier, impact_usd, reason
@@ -80,7 +118,9 @@ def read_dashboard(connection):
         filtered, hide_index=True, on_select="rerun", selection_mode="single-row",
         column_config={
             "exception_id": None, "order_id": "Order", "exception_type": "Exception",
-            "carrier": "Carrier", "tier": "Tier", "impact_usd": "USD at risk", "reason": "Evidence",
+            "carrier": "Carrier", "tier": "Tier",
+            "impact_usd": st.column_config.NumberColumn("USD at risk", format="$%.2f"),
+            "reason": "Evidence",
         },
     )
     if selection.selection.rows:
@@ -94,6 +134,50 @@ def read_dashboard(connection):
             SELECT source, reason, count(*) AS records
             FROM quarantine GROUP BY source, reason ORDER BY source, reason
         """).fetchall(), hide_index=True)
+
+
+def show_overview_charts(by_carrier, by_type):
+    carrier_data = [
+        {"Carrier": row["Carrier"], "USD at risk": float(row["USD at risk"])}
+        for row in by_carrier if row["USD at risk"] is not None
+    ]
+    carrier_column, type_column = st.columns(2)
+    with carrier_column.container(border=True):
+        st.subheader("Dollars at risk by carrier")
+        st.caption("Quantified billing overcharges and SLA penalties")
+        if carrier_data:
+            st.altair_chart(horizontal_bars(carrier_data, "Carrier", "USD at risk", "#3561d6", "$,.2f"))
+        else:
+            st.info("No quantified carrier exposure for this report.")
+    with type_column.container(border=True):
+        st.subheader("Exception counts by type")
+        st.caption("Includes cases without an assigned dollar impact")
+        if by_type:
+            st.altair_chart(horizontal_bars(by_type, "Type", "Cases", "#087f78", "d"))
+        else:
+            st.info("No exceptions for this report.")
+
+
+def horizontal_bars(rows, category, measure, color, number_format):
+    # Send only the chart fields to Vega. Tables retain exact SQL dollar values.
+    values = [{category: row[category], measure: row[measure]} for row in rows]
+    is_currency = number_format.startswith("$")
+    return (
+        alt.Chart(alt.InlineData(values=values))
+        .mark_bar(color=color, cornerRadiusEnd=4, size=20)
+        .encode(
+            x=alt.X(
+                field=measure, type="quantitative", title=None,
+                axis=alt.Axis(format="$,.0f") if is_currency else alt.Axis(format="d", tickMinStep=1),
+            ),
+            y=alt.Y(field=category, type="nominal", sort="-x", title=None, axis=alt.Axis(labelLimit=175)),
+            tooltip=[
+                alt.Tooltip(field=category, type="nominal"),
+                alt.Tooltip(field=measure, type="quantitative", format=number_format),
+            ],
+        )
+        .properties(height=185)
+    )
 
 
 def show_evidence(connection, row):
