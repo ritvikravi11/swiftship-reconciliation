@@ -1,0 +1,514 @@
+[
+  {
+    "invoice_id": "INV-001",
+    "order_id": "ORD-001",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-04T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-002",
+    "order_id": "ORD-002",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-05T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-003",
+    "order_id": "ORD-003",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-06T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-004",
+    "order_id": "ORD-004",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-07T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-005",
+    "order_id": "ORD-005",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-08T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-006",
+    "order_id": "ORD-006",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-09T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-007",
+    "order_id": "ORD-007",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-10T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-008",
+    "order_id": "ORD-008",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-11T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-009",
+    "order_id": "ORD-009",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-12T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-010",
+    "order_id": "ORD-010",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-13T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-011",
+    "order_id": "ORD-011",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-14T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-012",
+    "order_id": "ORD-012",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-15T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-013",
+    "order_id": "ORD-013",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-16T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-014",
+    "order_id": "ORD-014",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-17T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-015",
+    "order_id": "ORD-015",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-18T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-016",
+    "order_id": "ORD-016",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-19T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-017",
+    "order_id": "ORD-017",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-11T17:00:00+00:00",
+    "currency": "USD",
+    "amount": "$130.00"
+  },
+  {
+    "invoice_id": "INV-018",
+    "order_id": "ORD-018",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-21T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-019",
+    "order_id": "ORD-019",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-22T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-020",
+    "order_id": "ORD-020",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-23T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-021",
+    "order_id": "ORD-021",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-24T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-022",
+    "order_id": "ORD-022",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-25T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-023",
+    "order_id": "ORD-023",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-26T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-024",
+    "order_id": "ORD-024",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-27T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-025",
+    "order_id": "ORD-025",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-03T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-026",
+    "order_id": "ORD-026",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-04T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-027",
+    "order_id": "ORD-027",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-05T17:00:00+00:00",
+    "currency": "EUR",
+    "amount": "€ 110,00"
+  },
+  {
+    "invoice_id": "INV-028",
+    "order_id": "ORD-028",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-06T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-029",
+    "order_id": "ORD-029",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-07T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-030",
+    "order_id": "ORD-030",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-08T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-031",
+    "order_id": "ORD-031",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-09T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-032",
+    "order_id": "ORD-032",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-10T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-033",
+    "order_id": "ORD-033",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-11T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-034",
+    "order_id": "ORD-034",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-12T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-035",
+    "order_id": "ORD-035",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-13T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 142
+  },
+  {
+    "invoice_id": "INV-036",
+    "order_id": "ORD-036",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-14T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-037",
+    "order_id": "ORD-037",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-15T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-038",
+    "order_id": "ORD-038",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-16T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-039",
+    "order_id": "ORD-039",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-17T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-040",
+    "order_id": "ORD-040",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-18T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-041",
+    "order_id": "ORD-041",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-19T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-042",
+    "order_id": "ORD-042",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-20T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-043",
+    "order_id": "ORD-043",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-21T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-044",
+    "order_id": "ORD-044",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-22T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-045",
+    "order_id": "ORD-045",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-23T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-046",
+    "order_id": "ORD-046",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-24T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-047",
+    "order_id": "ORD-047",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-25T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-048",
+    "order_id": "ORD-048",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-26T17:00:00+00:00",
+    "currency": "USD",
+    "amount": "100.75"
+  },
+  {
+    "invoice_id": "INV-049",
+    "order_id": "ORD-049",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-27T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-050",
+    "order_id": "ORD-050",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-03T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-051",
+    "order_id": "ORD-051",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-04T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-052",
+    "order_id": "ORD-052",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-05T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-053",
+    "order_id": "ORD-053",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-06T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-054",
+    "order_id": "ORD-054",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-07T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-055",
+    "order_id": "ORD-055",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-08T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-056",
+    "order_id": "ORD-056",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-09T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-057",
+    "order_id": "ORD-057",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-10T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-058",
+    "order_id": "ORD-058",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-11T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-059",
+    "order_id": "ORD-059",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-12T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-060",
+    "order_id": "ORD-060",
+    "carrier": "ParcelJet",
+    "invoiced_at": "2026-12-13T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-017",
+    "order_id": "ORD-017",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-11T17:00:00+00:00",
+    "currency": "USD",
+    "amount": "$130.00"
+  },
+  {
+    "invoice_id": "INV-005-EXTRA",
+    "order_id": "ORD-005",
+    "carrier": "NorthStar",
+    "invoiced_at": "2026-12-25T10:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-ORPHAN",
+    "order_id": "ORD-998",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-04T17:00:00+00:00",
+    "currency": "USD",
+    "amount": 100
+  },
+  {
+    "invoice_id": "INV-BAD",
+    "order_id": "ORD-001",
+    "carrier": "BlueLine",
+    "invoiced_at": "2026-12-04T17:00:00+00:00",
+    "currency": "XXX",
+    "amount": 100
+  }
+]

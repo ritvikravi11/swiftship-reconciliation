@@ -1,0 +1,63 @@
+order_id,carrier,tier,promised_at,status,order_value_usd,contracted_usd,sla_penalty_usd
+ORD-001,BlueLine,Enterprise,2026-12-03T17:00:00+00:00,Active,455,100,25
+ORD-002,NorthStar,Standard,04/12/2026 17:00,Active,460,100,12
+ORD-003,ParcelJet,Enterprise,2026-12-05T17:00:00+00:00,Active,465,100,25
+ORD-004,BlueLine,Standard,06/12/2026 17:00,Active,470,100,12
+ORD-005,NorthStar,Enterprise,2026-12-07T17:00:00+00:00,Active,475,100,25
+ORD-006,ParcelJet,Standard,08/12/2026 17:00,Active,480,100,12
+ORD-007,BlueLine,Enterprise,2026-12-09T17:00:00+00:00,Active,485,100,25
+ORD-008,NorthStar,Standard,10/12/2026 17:00,Cancelled,490,100,12
+ORD-009,ParcelJet,Enterprise,2026-12-11T17:00:00+00:00,Duplicate,495,100,25
+ORD-010,BlueLine,Standard,12/12/2026 17:00,Active,500,100,12
+ORD-011,NorthStar,Enterprise,2026-12-13T17:00:00+00:00,Active,505,100,25
+ORD-012,ParcelJet,Standard,14/12/2026 17:00,Active,510,100,12
+ORD-013,BlueLine,Enterprise,2026-12-15T17:00:00+00:00,Active,515,100,25
+ORD-014,NorthStar,Standard,16/12/2026 17:00,Active,520,100,12
+ORD-015,ParcelJet,Enterprise,2026-12-17T17:00:00+00:00,Active,525,100,25
+ORD-016,BlueLine,Standard,18/12/2026 17:00,Active,530,100,12
+ORD-017,NorthStar,Enterprise,2026-12-10T17:00:00+00:00,Active,535,100,25
+ORD-018,ParcelJet,Standard,20/12/2026 17:00,Active,540,100,12
+ORD-019,BlueLine,Enterprise,2026-12-21T17:00:00+00:00,Active,545,100,25
+ORD-020,NorthStar,Standard,22/12/2026 17:00,Active,550,100,12
+ORD-021,ParcelJet,Enterprise,2026-12-23T17:00:00+00:00,Active,555,100,25
+ORD-022,,Standard,24/12/2026 17:00,Active,560,100,12
+ORD-023,NorthStar,Enterprise,2026-12-25T17:00:00+00:00,Active,565,100,25
+ORD-024,ParcelJet,Standard,26/12/2026 17:00,Active,570,100,12
+ORD-025,BlueLine,Enterprise,2026-12-02T17:00:00+00:00,Active,575,100,25
+ORD-026,NorthStar,Standard,03/12/2026 17:00,Active,580,100,12
+ORD-027,ParcelJet,Enterprise,2026-12-04T17:00:00+00:00,Active,585,100,25
+ORD-028,BlueLine,Standard,05/12/2026 17:00,Active,590,100,12
+ORD-029,NorthStar,Enterprise,2026-12-06T17:00:00+00:00,Active,595,100,25
+ORD-030,ParcelJet,Standard,07/12/2026 17:00,Active,600,100,12
+ORD-031,BlueLine,Enterprise,2026-12-08T17:00:00+00:00,Active,605,100,25
+ORD-032,NorthStar,Standard,09/12/2026 17:00,Active,610,100,12
+ORD-033,ParcelJet,Enterprise,2026-12-10T17:00:00+00:00,Active,615,100,25
+ORD-034,BlueLine,Standard,11/12/2026 17:00,Active,620,100,12
+ORD-035,NorthStar,Enterprise,2026-12-12T17:00:00+00:00,Active,625,100,25
+ORD-036,ParcelJet,Standard,13/12/2026 17:00,Active,630,100,12
+ORD-037,BlueLine,Enterprise,2026-12-14T17:00:00+00:00,Active,635,100,25
+ORD-038,NorthStar,Standard,15/12/2026 17:00,Active,640,100,12
+ORD-039,ParcelJet,Enterprise,2026-12-16T17:00:00+00:00,Active,645,100,25
+ORD-040,BlueLine,Standard,17/12/2026 17:00,Active,650,100,12
+ORD-041,NorthStar,Enterprise,2026-12-18T17:00:00+00:00,Active,655,100,25
+ORD-042,ParcelJet,Standard,19/12/2026 17:00,Active,660,100,12
+ORD-043,BlueLine,Enterprise,2026-12-20T17:00:00+00:00,Active,665,100,25
+ORD-044,NorthStar,Standard,21/12/2026 17:00,Active,670,100,12
+ORD-045,ParcelJet,Enterprise,2026-12-22T17:00:00+00:00,Active,675,100,25
+ORD-046,BlueLine,Standard,23/12/2026 17:00,Active,680,100,12
+ORD-047,NorthStar,Enterprise,2026-12-24T17:00:00+00:00,Active,685,100,25
+ORD-048,ParcelJet,Standard,25/12/2026 17:00,Active,690,100,12
+ORD-049,BlueLine,Enterprise,2026-12-26T17:00:00+00:00,Active,695,100,25
+ORD-050,NorthStar,Standard,02/12/2026 17:00,Active,700,100,12
+ORD-051,ParcelJet,Enterprise,2026-12-03T17:00:00+00:00,Active,705,100,25
+ORD-052,BlueLine,Standard,04/12/2026 17:00,Active,710,100,12
+ORD-053,NorthStar,Enterprise,2026-12-05T17:00:00+00:00,Active,715,100,25
+ORD-054,ParcelJet,Standard,06/12/2026 17:00,Active,720,100,12
+ORD-055,BlueLine,Enterprise,2026-12-07T17:00:00+00:00,Active,725,100,25
+ORD-056,NorthStar,Standard,08/12/2026 17:00,Active,730,100,12
+ORD-057,ParcelJet,Enterprise,2026-12-09T17:00:00+00:00,Active,735,100,25
+ORD-058,BlueLine,Standard,10/12/2026 17:00,Active,740,100,12
+ORD-059,NorthStar,Enterprise,2026-12-11T17:00:00+00:00,Active,745,100,25
+ORD-060,ParcelJet,Standard,12/12/2026 17:00,Active,750,100,12
+ORD-005,NorthStar,Enterprise,2026-12-07T17:00:00+00:00,Active,475,100,25
+ORD-BAD,NorthStar,Enterprise,31/02/2026 12:00,Active,655,100,25
